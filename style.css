@@ -1,0 +1,859 @@
+/* ========== BASIC RESET ========== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background: radial-gradient(circle at top, #c4e4ff, #eef2ff);
+    color: #111827;
+    min-height: 100vh;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.page-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 18px 16px 40px;
+}
+
+/* ========== HEADER ========== */
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.logo-icon {
+    font-size: 1.6rem;
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.main-nav a {
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 999px;
+    transition: background 0.2s, color 0.2s, transform 0.1s;
+}
+
+.main-nav a:hover {
+    background: rgba(37, 99, 235, 0.1);
+    transform: translateY(-1px);
+}
+
+.main-nav a.active {
+    background: #2563eb;
+    color: #fff;
+}
+
+.nav-user {
+    font-size: 0.9rem;
+    color: #4b5563;
+    margin-right: 4px;
+}
+
+/* =========== LAYOUT =========== */
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+/* Общ стил за всички "карти" */
+.card {
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 18px;
+    padding: 18px 16px 20px;
+    box-shadow: 0 16px 36px rgba(15, 23, 42, 0.18);
+    backdrop-filter: blur(8px);
+}
+
+/* ========== HERO (снимка + текст) ========== */
+
+.hero-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: center;
+}
+
+.hero-text {
+    max-width: 560px;
+}
+
+.hero-text h1 {
+    font-size: 1.9rem;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+.hero-list {
+    margin-top: 10px;
+    margin-left: 18px;
+    color: #374151;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.hero-list li {
+    margin-bottom: 4px;
+}
+
+.hero-actions {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.hero-image img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-height: 260px;
+    object-fit: cover;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.25);
+    transform: rotate(-2deg);
+}
+
+/* ========== ОБЩИ СЕКЦИИ ПОД HERO ========== */
+
+.section {
+    margin-top: 6px;
+}
+
+.section h2 {
+    font-size: 1.4rem;
+    margin-bottom: 6px;
+}
+
+.section-intro {
+    color: #4b5563;
+    margin-bottom: 10px;
+    max-width: 800px;
+}
+
+/* ========== "КАКВО Е MINDTRACK" ========== */
+
+.about-section {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* feature карти (3-те колонки) */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+}
+
+.feature-card {
+    background: #f9fafb;
+    border-radius: 16px;
+    padding: 12px 12px 14px;
+}
+
+.feature-icon {
+    font-size: 1.6rem;
+    margin-bottom: 4px;
+}
+
+.feature-card h3 {
+    font-size: 1.02rem;
+    margin-bottom: 4px;
+}
+
+.feature-card p {
+    font-size: 0.9rem;
+    color: #4b5563;
+}
+
+
+
+.steps-title {
+    margin-top: 8px;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+    margin-top: 6px;
+}
+
+.step-card {
+    background: #f9fafb;
+    border-radius: 16px;
+    padding: 12px 12px 14px;
+    position: relative;
+}
+
+.step-number {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #9ca3af;
+}
+
+.step-card h3 {
+    font-size: 1.02rem;
+    margin-bottom: 4px;
+}
+
+/* ========== LOGIN / REGISTER + ФОРМА ========== */
+
+.entries-section {
+    margin-top: 6px;
+}
+
+.cta-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+    margin-top: 10px;
+}
+
+.cta-card {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 18px;
+    padding: 16px 14px;
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.12);
+}
+
+.cta-card h3 {
+    font-size: 1.05rem;
+    margin-bottom: 4px;
+}
+
+.cta-card p {
+    font-size: 0.9rem;
+    color: #4b5563;
+    margin-bottom: 10px;
+}
+
+.main-form-card {
+    margin-top: 10px;
+}
+
+/* ========== ФОРМИ ========== */
+
+.grid-two {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.1fr);
+    gap: 18px;
+    margin-top: 8px;
+}
+
+.form-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    margin-top: 6px;
+    padding: 9px 10px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    background: #f9fafb;
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: border 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.18);
+    background: #fff;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+/* ========== BUTTONS ========== */
+
+.primary-btn {
+    display: inline-block;
+    padding: 9px 18px;
+    border-radius: 999px;
+    border: none;
+    background: linear-gradient(135deg, #2563eb, #4f46e5);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.95rem;
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.35);
+    transition: transform 0.12s, box-shadow 0.12s, opacity 0.12s;
+    text-align: center;
+}
+
+.primary-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 16px 30px rgba(37, 99, 235, 0.4);
+}
+
+.primary-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+}
+
+.secondary-btn {
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid #2563eb;
+    background: transparent;
+    color: #2563eb;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.full-width {
+    width: 100%;
+}
+
+/* ========== TEXT HELPERS ========== */
+
+.error {
+    margin-top: 8px;
+    color: #dc2626;
+    font-size: 0.9rem;
+}
+
+.error-list {
+    background: #fee2e2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+}
+
+.link-row {
+    margin-top: 14px;
+    font-size: 0.9rem;
+}
+
+.small-link {
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+/* ========== HISTORY PAGE (view_entries.php) ========== */
+
+.list-card {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.list-header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.entries-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.entry {
+    padding: 12px;
+    border-radius: 14px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.entry:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 22px rgba(15, 23, 42, 0.15);
+    background: #ffffff;
+}
+
+.entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.entry-date {
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+.entry-note {
+    font-size: 0.92rem;
+    color: #374151;
+    line-height: 1.4;
+}
+
+/* Badges за настроения */
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.badge-happy {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.badge-neutral {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.badge-sad {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.badge-stressed {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+/* ========== FOOTER ========== */
+
+.main-footer {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+/* ========== RESPONSIVE ========== */
+
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .hero-main {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        order: -1;
+    }
+
+    .grid-two {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* === Декоративни емотиконки – комбиниран вариант === */
+
+/* базов стил за всички емотиконки във фона */
+.emoji-decor {
+    position: fixed;
+    font-size: 4.8rem;
+    opacity: 0.52;
+    pointer-events: none;
+    z-index: 0;
+    filter: saturate(1.5) brightness(1.05);
+}
+
+/* Съдържанието се показва над emoji layer */
+.page-wrapper,
+.main-header {
+    position: relative;
+    z-index: 1;
+}
+
+/* статични прозрачни емотиконки */
+.emoji-1 { top: 16%; left: 8%; }
+.emoji-2 { top: 18%; right: 10%; }
+.emoji-3 { bottom: 18%; left: 18%; }
+.emoji-4 { bottom: 12%; right: 18%; }
+
+/* плаващи емотиконки */
+.emoji-f1 { top: 45%; left: 6%; }
+.emoji-f2 { top: 55%; right: 8%; }
+.emoji-f3 { bottom: 8%; left: 6%; }
+
+.floating {
+    animation: float 10s infinite alternate ease-in-out;
+}
+
+/* леко поклащане */
+@keyframes float {
+    from { transform: translateY(0px) rotate(0deg); }
+    to   { transform: translateY(-25px) rotate(5deg); }
+}
+
+/* на малки екрани ги махаме, за да не пречат */
+@media (max-width: 768px) {
+    .emoji-decor {
+        display: none;
+    }
+}
+
+
+
+
+/* === DASHBOARD (табло) === */
+
+.dashboard-card h1 {
+    font-size: 1.6rem;
+    margin-bottom: 6px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 12px;
+    margin: 14px 0;
+}
+
+.stat-card {
+    background: #f9fafb;
+    border-radius: 14px;
+    padding: 10px 12px;
+    text-align: center;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 4px;
+}
+
+.stat-number {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.dashboard-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.dashboard-block {
+    background: #f9fafb;
+    border-radius: 14px;
+    padding: 12px 12px 14px;
+}
+
+.dash-date {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin-bottom: 6px;
+}
+
+.dash-note {
+    font-size: 0.95rem;
+    color: #374151;
+}
+
+.dash-recent-list {
+    list-style: none;
+    font-size: 0.9rem;
+}
+
+.dash-recent-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 4px 0;
+    border-bottom: 1px dashed #e5e7eb;
+}
+
+.dash-recent-list li:last-child {
+    border-bottom: none;
+}
+
+.dash-recent-date {
+    color: #6b7280;
+}
+
+.dash-recent-note {
+    color: #374151;
+    flex: 1;
+    text-align: right;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .dashboard-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   🌙 DARK MODE
+   Активира се с class="dark" на <html>
+   ======================================== */
+
+/* ── Toggle бутон ── */
+.dark-toggle {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1.5px solid #e2e8f0;
+    background: #f8fafc;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    flex-shrink: 0;
+    padding: 0;
+}
+
+.dark-toggle:hover {
+    border-color: #2563eb;
+    background: #eff6ff;
+    transform: scale(1.1);
+}
+
+html.dark .dark-toggle {
+    border-color: #4f46e5;
+    background: #1e1b4b;
+}
+
+html.dark .dark-toggle:hover {
+    background: #2e2b6b;
+    border-color: #818cf8;
+}
+
+/* ── Основни dark цветове ── */
+html.dark body {
+    background: radial-gradient(circle at top, #0f172a, #1e1b4b);
+    color: #e2e8f0;
+}
+
+html.dark a {
+    color: #818cf8;
+}
+
+html.dark a:hover {
+    color: #a5b4fc;
+}
+
+/* ── Header & Nav ── */
+html.dark .main-nav a {
+    color: #cbd5e1;
+}
+
+html.dark .main-nav a:hover {
+    background: rgba(99, 102, 241, 0.15);
+    color: #a5b4fc;
+}
+
+html.dark .main-nav a.active {
+    background: #4f46e5;
+    color: #fff;
+}
+
+html.dark .nav-user {
+    color: #94a3b8;
+}
+
+/* ── Карти ── */
+html.dark .card {
+    background: rgba(30, 27, 75, 0.85);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(99, 102, 241, 0.15);
+}
+
+html.dark .feature-card,
+html.dark .step-card,
+html.dark .stat-card,
+html.dark .dashboard-block,
+html.dark .cta-card,
+html.dark .entry {
+    background: rgba(15, 23, 42, 0.6);
+    border-color: rgba(99, 102, 241, 0.15);
+}
+
+html.dark .entry:hover {
+    background: rgba(30, 27, 75, 0.8);
+}
+
+/* ── Форми ── */
+html.dark input[type="text"],
+html.dark input[type="email"],
+html.dark input[type="password"],
+html.dark input[type="date"],
+html.dark select,
+html.dark textarea {
+    background: #0f172a;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+html.dark input:focus,
+html.dark select:focus,
+html.dark textarea:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+    background: #1e293b;
+}
+
+html.dark label {
+    color: #cbd5e1;
+}
+
+/* ── Текст ── */
+html.dark .hero-text p,
+html.dark .section-intro,
+html.dark .feature-card p,
+html.dark .entry-note,
+html.dark .dash-note {
+    color: #94a3b8;
+}
+
+html.dark .entry-date,
+html.dark .dash-date,
+html.dark .dash-recent-date,
+html.dark .stat-label,
+html.dark .main-footer {
+    color: #64748b;
+}
+
+html.dark .hero-list {
+    color: #94a3b8;
+}
+
+/* ── Badges ── */
+html.dark .badge-happy    { background: #14532d; color: #86efac; }
+html.dark .badge-neutral  { background: #1e293b; color: #94a3b8; }
+html.dark .badge-sad      { background: #1e3a8a; color: #93c5fd; }
+html.dark .badge-stressed { background: #7f1d1d; color: #fca5a5; }
+
+/* ── Secondary button ── */
+html.dark .secondary-btn {
+    border-color: #6366f1;
+    color: #818cf8;
+}
+
+html.dark .secondary-btn:hover {
+    background: rgba(99, 102, 241, 0.1);
+}
+
+/* ── Dashboard ── */
+html.dark .dash-recent-list li {
+    border-bottom-color: #1e293b;
+}
+
+html.dark .dash-recent-note {
+    color: #94a3b8;
+}
+
+/* ── Error ── */
+html.dark .error-list {
+    background: #450a0a;
+    border-color: #7f1d1d;
+    color: #fca5a5;
+}
+
+/* ── Step number ── */
+html.dark .step-number {
+    color: #475569;
+}
+
+/* ── Footer ── */
+html.dark .main-footer {
+    color: #475569;
+}
+
+/* ── Emoji layer ── */
+html.dark .emoji-decor {
+    opacity: 0.18;
+    filter: saturate(0.8);
+}
+
+/* ── Smooth transition ── */
+body,
+.card,
+.feature-card,
+.step-card,
+.stat-card,
+.dashboard-block,
+.entry,
+.cta-card,
+input, select, textarea,
+.main-nav a,
+.badge {
+    transition: background 0.3s, color 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+

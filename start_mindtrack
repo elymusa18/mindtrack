@@ -1,0 +1,13 @@
+#!/bin/bash
+
+echo "🚀 Стартирам Apache..."
+sudo service apache2 start
+
+echo "🗄️ Стартирам MySQL..."
+sudo service mysql start
+
+echo ""
+echo "✅ MindTrack е стартиран!"
+echo "🌐 Отвори в браузъра: http://localhost/mindtrack/"
+echo ""
+

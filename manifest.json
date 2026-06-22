@@ -1,0 +1,62 @@
+{
+  "name": "MindTrack – Дневник на настроението",
+  "short_name": "MindTrack",
+  "description": "Твоят личен дневник на настроението. Записвай, следи и разбирай себе си.",
+  "start_url": "/mindtrack/index.php",
+  "scope": "/mindtrack/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f3f0ff",
+  "theme_color": "#7c3aed",
+  "lang": "bg",
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["health", "lifestyle", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Нов запис",
+      "short_name": "Запис",
+      "description": "Добави запис за настроението си",
+      "url": "/mindtrack/index.php#mood-form-section",
+      "icons": [{ "src": "images/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "История",
+      "short_name": "История",
+      "description": "Виж историята на настроенията си",
+      "url": "/mindtrack/view_entries.php",
+      "icons": [{ "src": "images/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Табло",
+      "short_name": "Табло",
+      "description": "Виж статистиките си",
+      "url": "/mindtrack/dashboard.php",
+      "icons": [{ "src": "images/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
